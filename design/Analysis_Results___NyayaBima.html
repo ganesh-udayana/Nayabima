@@ -1,0 +1,516 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analysis Results — NyayaBima</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea2e75ea72687324===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F4EFE5',
+        'on-background': '#202B25',
+        'surface': '#FFFCF6',
+        'on-surface': '#202B25',
+        'surface-container': '#F5F0E6',
+        'on-surface-container': '#202B25',
+        'surface-container-high': '#ECE6DA',
+        'on-surface-variant': '#5E6057',
+        'secondary-text': '#77796F',
+        'border': '#E7E2D8',
+        'outline': '#77796F',
+        'outline-variant': '#E7E2D8',
+        'primary': '#245B66',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#1D4A53',
+        'primary-container': '#E4EFF1',
+        'on-primary-container': '#00363F',
+        'secondary': '#82977F',
+        'on-secondary': '#141F13',
+        'secondary-container': '#E8EFE7',
+        'on-secondary-container': '#233522',
+        'accent': '#C49A58',
+        'on-accent': '#281800',
+        'accent-container': '#F9F1E3',
+        'on-accent-container': '#432C00',
+        'verdict-green': '#287A50',
+        'on-verdict-green': '#FFFFFF',
+        'verdict-green-container': '#E6F4EC',
+        'on-verdict-green-container': '#003920',
+        'verdict-amber': '#C38A2D',
+        'on-verdict-amber': '#291800',
+        'verdict-amber-container': '#FDF3E1',
+        'on-verdict-amber-container': '#442B00',
+        'verdict-red': '#B94B45',
+        'on-verdict-red': '#FFFFFF',
+        'verdict-red-container': '#FBEAE9',
+        'on-verdict-red-container': '#640B0E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"STIX Two Text"', 'sans-serif'],
+        'headline': ['"STIX Two Text"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased overflow-x-hidden">
+  <div class="min-h-screen flex bg-background">
+    <!-- Persistent Left Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex w-64 bg-surface border-r border-border flex-col justify-between min-h-screen flex-shrink-0 transition-colors duration-state-change">
+      <div>
+        <div class="h-16 px-5 border-b border-border flex items-center justify-between gap-3">
+          <a href="../overview/Overview.html" class="flex items-center gap-3 min-w-0">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="flex-shrink-0">
+              <rect x="2" y="2" width="28" height="28" rx="6" fill="#245B66"></rect>
+              <path d="M16 7V25M10 12H22M10 12L8 18C8 19.6569 9.34315 21 11 21C12.6569 21 14 19.6569 14 18L12 12M22 12L20 18C20 19.6569 21.3431 21 23 21C24.6569 21 26 19.6569 26 18L24 12" stroke="#FFFCF6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="16" cy="7" r="2" fill="#C49A58"></circle>
+            </svg>
+            <div class="sidebar-label flex flex-col min-w-0">
+              <span class="font-headline text-headline-md text-on-surface leading-none">NyayaBima</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant mt-0.5">Claim Intelligence</span>
+            </div>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="p-3 flex flex-col gap-1">
+          <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">home</span>
+            <span class="sidebar-label">Overview</span>
+          </a>
+          <a href="../new-claim-analysis/NewClaimAnalysis.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">upload_file</span>
+            <span class="sidebar-label">New Claim Analysis</span>
+          </a>
+          <a href="../analysis-results/AnalysisResults.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px] text-primary flex-shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">analytics</span>
+            <span class="sidebar-label">Analysis Results</span>
+          </a>
+          <a href="../policy-evidence/PolicyEvidence.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">policy</span>
+            <span class="sidebar-label">Policy Evidence</span>
+          </a>
+          <a href="../appeal-letter/AppealLetter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">edit_document</span>
+            <span class="sidebar-label">Appeal Letter</span>
+          </a>
+          <a href="../escalation-guide/EscalationGuide.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">gavel</span>
+            <span class="sidebar-label">Escalation Guide</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-border">
+        <div class="sidebar-label bg-surface-container border border-border rounded-md p-3 flex flex-col gap-1.5">
+          <div class="flex items-center gap-1.5 text-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">info</span>
+            <span class="font-label text-label-md">Preparation Aid Only</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant">
+            NyayaBima helps prepare evidence-backed appeals. It does not provide legal advice.
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0 min-h-screen">
+      <header class="h-16 bg-surface border-b border-border px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="flex items-center gap-3 min-w-0">
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+          <button id="sidebar-collapse-btn" type="button" aria-label="Toggle sidebar" class="hidden lg:inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dock_to_right</span>
+          </button>
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="font-label text-label-md text-on-surface-variant hidden sm:inline">Workspace</span>
+            <span class="text-on-surface-variant hidden sm:inline" aria-hidden="true">/</span>
+            <span class="font-title text-title-sm text-on-surface">Analysis Results</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-verdict-green-container text-on-verdict-green-container border border-verdict-green/20">
+            <span class="w-2 h-2 rounded-full bg-verdict-green" aria-hidden="true"></span>
+            <span class="font-label text-label-md">Session Active</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-border">
+            <span class="material-symbols-outlined text-[15px] text-primary" aria-hidden="true">shield_lock</span>
+            <span class="font-label text-label-md">Zero-Retention Privacy</span>
+          </span>
+          <button id="help-modal-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-border bg-surface text-on-surface hover:bg-surface-container transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">help_outline</span>
+            <span class="font-label text-label-md hidden sm:inline">Help</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 px-4 sm:px-6 lg:px-10 py-8 lg:py-10 max-w-[1160px] w-full mx-auto flex flex-col gap-8">
+        <!-- Page Title & Actions -->
+        <section class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-border pb-6">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded bg-accent-container text-on-accent-container font-mono text-mono-sm">DEMO DATA</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant">VERIFIED RAG OUTPUT</span>
+            </div>
+            <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface" data-design-text-token="display-md">
+              Your Claim Intelligence Report
+            </h1>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="../policy-evidence/PolicyEvidence.html" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-surface text-primary border border-primary hover:bg-primary-container font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">policy</span>
+              <span>Inspect Policy Evidence</span>
+            </a>
+            <a href="../appeal-letter/AppealLetter.html" class="inline-flex items-center gap-2 px-5 py-2 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_document</span>
+              <span>Draft Appeal Letter</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- CLAIM SUMMARY -->
+        <section class="bg-surface border border-border rounded-lg p-6 flex flex-col gap-4">
+          <div class="flex items-center justify-between border-b border-border pb-3">
+            <h2 class="font-title text-title-lg text-on-surface">Claim Summary</h2>
+            <span class="font-mono text-mono-sm text-on-surface-variant">Sample Demo Policyholder Record</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            <div class="bg-surface-container border border-border rounded-md p-3.5 flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface-variant">Claim Number</span>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums">CLM-IND-2026-08842</span>
+            </div>
+            <div class="bg-surface-container border border-border rounded-md p-3.5 flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface-variant">Policy Number</span>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums">SH-COM-449102-25</span>
+            </div>
+            <div class="bg-surface-container border border-border rounded-md p-3.5 flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface-variant">Rejection Date</span>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums">14 Nov 2026</span>
+            </div>
+            <div class="bg-surface-container border border-border rounded-md p-3.5 flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface-variant">Rejection Reason</span>
+              <span class="font-title text-title-sm text-on-surface">Pre-Existing Disease Waiting Period</span>
+            </div>
+            <div class="bg-surface-container border border-border rounded-md p-3.5 flex flex-col gap-1">
+              <span class="font-label text-label-md text-on-surface-variant">Cited Clause</span>
+              <span class="font-mono text-mono-md text-primary">Clause 4.1 (Page 14)</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- VERDICT SECTION -->
+        <section class="bg-surface border border-border rounded-lg p-6 sm:p-8 flex flex-col gap-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-border pb-4">
+            <div>
+              <span class="font-mono text-mono-sm text-on-surface-variant">APPEAL STRENGTH ASSESSMENT</span>
+              <h2 class="font-headline text-headline-lg text-on-surface mt-1">Verdict &amp; Evidence Balance</h2>
+            </div>
+
+            <!-- Interactive Demo Verdict Switcher -->
+            <div role="tablist" aria-label="Preview verdict states" class="inline-flex items-center gap-1 p-1 rounded bg-surface-container border border-border">
+              <button type="button" role="tab" aria-selected="false" data-verdict="green" class="verdict-tab px-3 py-1.5 rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface cursor-pointer">Green</button>
+              <button type="button" role="tab" aria-selected="true" data-verdict="amber" class="verdict-tab px-3 py-1.5 rounded-sm font-label text-label-md bg-surface text-on-surface shadow-sm cursor-pointer">Amber (Demo)</button>
+              <button type="button" role="tab" aria-selected="false" data-verdict="red" class="verdict-tab px-3 py-1.5 rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface cursor-pointer">Red</button>
+            </div>
+          </div>
+
+          <!-- Large Verdict Banner -->
+          <div id="verdict-banner" class="rounded-lg p-6 bg-verdict-amber-container border border-verdict-amber/30 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="flex items-start gap-4">
+              <div id="verdict-icon-box" class="w-12 h-12 rounded-md bg-verdict-amber text-on-verdict-amber flex items-center justify-center flex-shrink-0">
+                <span id="verdict-icon" class="material-symbols-outlined text-[26px]" aria-hidden="true">balance</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center gap-2.5 flex-wrap">
+                  <span id="verdict-badge" class="font-mono text-mono-sm px-2.5 py-0.5 rounded bg-verdict-amber text-on-verdict-amber">AMBER VERDICT</span>
+                  <span class="font-mono text-mono-sm text-on-verdict-amber-container">Evidence Availability: Partial (5 Verified Clauses)</span>
+                </div>
+                <h3 id="verdict-title" class="font-headline text-headline-lg text-on-verdict-amber-container">
+                  AMBER — Appeal May Be Arguable
+                </h3>
+                <p id="verdict-summary" class="font-body text-body-md text-on-verdict-amber-container max-w-prose">
+                  Your policy contains a 36-month Pre-Existing Disease (PED) waiting period, but portability credit under Clause 4.1(b) and IRDAI norms may waive or reduce this period if prior continuous policy certificates are attached.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Supporting / Opposing / Missing Breakdown -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+            <!-- Reasons Supporting an Appeal -->
+            <article class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-3 h-full">
+              <div class="flex items-center gap-2 text-verdict-green">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">thumb_up</span>
+                <h3 class="font-title text-title-md text-on-surface">Reasons Supporting an Appeal</h3>
+              </div>
+              <ul id="appeal-reasons-list" class="flex flex-col gap-2.5 font-body text-body-sm text-on-surface-variant list-disc pl-4">
+                <li><strong>Clause 4.1(b) (Page 14):</strong> Prior continuous coverage portability credit reduces the 36-month waiting period.</li>
+                <li><strong>Clause 6.4 (Page 22):</strong> Hospitalization for acute cardiac symptoms was not documented as a pre-existing diagnosis prior to policy inception.</li>
+                <li><strong>Burden of Proof:</strong> Rejection letter does not cite specific pre-policy medical records establishing prior diagnosis.</li>
+              </ul>
+            </article>
+
+            <!-- Reasons Supporting the Rejection -->
+            <article class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-3 h-full">
+              <div class="flex items-center gap-2 text-verdict-red">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">gavel</span>
+                <h3 class="font-title text-title-md text-on-surface">Reasons Supporting Rejection</h3>
+              </div>
+              <ul id="rejection-reasons-list" class="flex flex-col gap-2.5 font-body text-body-sm text-on-surface-variant list-disc pl-4">
+                <li><strong>Clause 4.1 (Page 14):</strong> Standard 36-month PED exclusion applies if no prior policy portability was declared at proposal stage.</li>
+                <li><strong>Discharge Summary Note:</strong> Treating physician noted a 4-year history of borderline hypertension in clinical history.</li>
+              </ul>
+            </article>
+
+            <!-- Important Missing Information -->
+            <article class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-3 h-full">
+              <div class="flex items-center gap-2 text-accent">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">help</span>
+                <h3 class="font-title text-title-md text-on-surface">Important Missing Information</h3>
+              </div>
+              <ul id="missing-info-list" class="flex flex-col gap-2.5 font-body text-body-sm text-on-surface-variant list-disc pl-4">
+                <li>Prior insurer policy schedule (2022–2025) confirming continuous renewal without break.</li>
+                <li>Treating doctor&#39;s clarification certificate separating current acute event from historical hypertension.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- REJECTION EXPLANATION -->
+        <section class="bg-surface border border-border rounded-lg p-6 sm:p-8 flex flex-col gap-6">
+          <div class="border-b border-border pb-4">
+            <span class="font-mono text-mono-sm text-primary">PLAIN-ENGLISH TRANSLATION</span>
+            <h2 class="font-headline text-headline-lg text-on-surface mt-1">Rejection Explanation</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-2">
+              <span class="font-label text-label-md text-on-surface-variant">Original Rejection Reason (TPA Notice)</span>
+              <p class="font-body text-body-md text-on-surface italic">
+                “Claim repudiated under Clause 4.1 (Pre-Existing Disease Waiting Period of 36 months) as insured was diagnosed with hypertension prior to policy inception.”
+              </p>
+            </div>
+
+            <div class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-2">
+              <span class="font-label text-label-md text-primary">Simple-English Explanation</span>
+              <p class="font-body text-body-md text-on-surface">
+                The insurer is saying your current hospitalization is linked to a health condition that existed before you bought this policy, and the 3-year waiting period has not finished yet.
+              </p>
+            </div>
+
+            <div class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-2">
+              <span class="font-label text-label-md text-on-surface-variant">Why the Insurer May Have Applied This Clause</span>
+              <p class="font-body text-body-md text-on-surface-variant">
+                The hospital discharge summary mentions a multi-year history of elevated blood pressure, which the claims assessor treated as an undisclosed or waiting-period-bound pre-existing condition.
+              </p>
+            </div>
+
+            <div class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-2">
+              <span class="font-label text-label-md text-verdict-green">What the Policy Actually States</span>
+              <p class="font-body text-body-md text-on-surface-variant">
+                Clause 4.1(b) (Page 14) explicitly grants waiting-period credit for years served under a ported policy, and Clause 6.4 (Page 22) requires direct medical nexus—not merely an incidental comorbidity note.
+              </p>
+            </div>
+          </div>
+
+          <p class="font-body text-body-sm text-on-surface-variant border-t border-border pt-4">
+            <strong>Disclaimer:</strong> NyayaBima provides structured policy analysis as a preparation aid, not legal advice. Verify all enclosed documents before submitting to your insurer&#39;s Grievance Redressal Officer.
+          </p>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer & Help Modal -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-drawer-title" class="bg-surface text-on-surface border-r border-border p-5 w-72 min-h-screen m-0 backdrop:bg-on-background/40">
+    <header class="flex items-center justify-between pb-4 border-b border-border">
+      <h2 id="mobile-drawer-title" class="font-headline text-headline-md text-on-surface">NyayaBima</h2>
+      <button id="close-drawer-btn" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="py-4 flex flex-col gap-1">
+      <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Overview</a>
+      <a href="../new-claim-analysis/NewClaimAnalysis.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">New Claim Analysis</a>
+      <a href="../analysis-results/AnalysisResults.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg">Analysis Results</a>
+      <a href="../policy-evidence/PolicyEvidence.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Policy Evidence</a>
+      <a href="../appeal-letter/AppealLetter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Appeal Letter</a>
+      <a href="../escalation-guide/EscalationGuide.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Escalation Guide</a>
+    </nav>
+  </dialog>
+
+  <dialog id="help-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="help-modal-title" class="bg-surface text-on-surface border border-border rounded-lg p-6 max-w-lg w-full shadow-lg backdrop:bg-on-background/40">
+    <header class="flex items-start justify-between gap-4 pb-4 border-b border-border">
+      <div>
+        <h2 id="help-modal-title" class="font-headline text-headline-md text-on-surface">Understanding Your Verdict</h2>
+        <p class="font-body text-body-sm text-on-surface-variant mt-1">Green, Amber, and Red appeal strength criteria.</p>
+      </div>
+      <button id="close-help-btn" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="py-4 flex flex-col gap-3 font-body text-body-sm text-on-surface-variant">
+      <p><strong class="text-verdict-green">GREEN — Strong Appeal:</strong> Policy wording directly contradicts the cited rejection ground.</p>
+      <p><strong class="text-verdict-amber">AMBER — Arguable / Missing Info:</strong> Policy exceptions or portability rules may apply, subject to supporting records.</p>
+      <p><strong class="text-verdict-red">RED — Rejection Appears Valid:</strong> Cited exclusion is clearly supported by the policy wording.</p>
+    </div>
+    <footer class="flex justify-end pt-3 border-t border-border">
+      <button id="confirm-help-btn" type="button" class="px-4 py-2 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg cursor-pointer">Understood</button>
+    </footer>
+  </dialog>
+
+  <script>
+    (function () {
+      var states = {
+        green: {
+          banner: 'rounded-lg p-6 bg-verdict-green-container border border-verdict-green/30 flex flex-col lg:flex-row lg:items-center justify-between gap-6',
+          iconBox: 'w-12 h-12 rounded-md bg-verdict-green text-on-verdict-green flex items-center justify-center flex-shrink-0',
+          icon: 'verified',
+          badge: 'font-mono text-mono-sm px-2.5 py-0.5 rounded bg-verdict-green text-on-verdict-green',
+          badgeText: 'GREEN VERDICT',
+          titleClass: 'font-headline text-headline-lg text-on-verdict-green-container',
+          title: 'GREEN \u2014 Strong Appeal',
+          summaryClass: 'font-body text-body-md text-on-verdict-green-container max-w-prose',
+          summary: 'Verified policy clauses directly contradict the insurer\u2019s cited waiting period exclusion. Continuous coverage credit is established on Page 14.'
+        },
+        amber: {
+          banner: 'rounded-lg p-6 bg-verdict-amber-container border border-verdict-amber/30 flex flex-col lg:flex-row lg:items-center justify-between gap-6',
+          iconBox: 'w-12 h-12 rounded-md bg-verdict-amber text-on-verdict-amber flex items-center justify-center flex-shrink-0',
+          icon: 'balance',
+          badge: 'font-mono text-mono-sm px-2.5 py-0.5 rounded bg-verdict-amber text-on-verdict-amber',
+          badgeText: 'AMBER VERDICT',
+          titleClass: 'font-headline text-headline-lg text-on-verdict-amber-container',
+          title: 'AMBER \u2014 Appeal May Be Arguable',
+          summaryClass: 'font-body text-body-md text-on-verdict-amber-container max-w-prose',
+          summary: 'Your policy contains a 36-month Pre-Existing Disease (PED) waiting period, but portability credit under Clause 4.1(b) and IRDAI norms may waive or reduce this period if prior continuous policy certificates are attached.'
+        },
+        red: {
+          banner: 'rounded-lg p-6 bg-verdict-red-container border border-verdict-red/30 flex flex-col lg:flex-row lg:items-center justify-between gap-6',
+          iconBox: 'w-12 h-12 rounded-md bg-verdict-red text-on-verdict-red flex items-center justify-center flex-shrink-0',
+          icon: 'gpp_bad',
+          badge: 'font-mono text-mono-sm px-2.5 py-0.5 rounded bg-verdict-red text-on-verdict-red',
+          badgeText: 'RED VERDICT',
+          titleClass: 'font-headline text-headline-lg text-on-verdict-red-container',
+          title: 'RED \u2014 Rejection Appears Valid',
+          summaryClass: 'font-body text-body-md text-on-verdict-red-container max-w-prose',
+          summary: 'The policy schedule confirms an active waiting period without portability credit, and the cited exclusion aligns with the submitted medical record.'
+        }
+      };
+
+      document.querySelectorAll('.verdict-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var key = tab.getAttribute('data-verdict');
+          var s = states[key];
+          document.querySelectorAll('.verdict-tab').forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.className = 'verdict-tab px-3 py-1.5 rounded-sm font-label text-label-md text-on-surface-variant hover:text-on-surface cursor-pointer';
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'verdict-tab px-3 py-1.5 rounded-sm font-label text-label-md bg-surface text-on-surface shadow-sm cursor-pointer';
+
+          document.getElementById('verdict-banner').className = s.banner;
+          document.getElementById('verdict-icon-box').className = s.iconBox;
+          document.getElementById('verdict-icon').textContent = s.icon;
+          var badge = document.getElementById('verdict-badge');
+          badge.className = s.badge;
+          badge.textContent = s.badgeText;
+          var title = document.getElementById('verdict-title');
+          title.className = s.titleClass;
+          title.textContent = s.title;
+          var summary = document.getElementById('verdict-summary');
+          summary.className = s.summaryClass;
+          summary.textContent = s.summary;
+        });
+      });
+
+      var sidebar = document.getElementById('app-sidebar');
+      var collapseBtn = document.getElementById('sidebar-collapse-btn');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', function () {
+          var collapsed = sidebar.classList.toggle('w-20');
+          sidebar.classList.toggle('w-64', !collapsed);
+          sidebar.querySelectorAll('.sidebar-label').forEach(function (el) { el.classList.toggle('hidden', collapsed); });
+        });
+      }
+      var drawer = document.getElementById('mobile-nav-drawer');
+      document.getElementById('mobile-menu-btn').addEventListener('click', function () { drawer.showModal(); });
+      document.getElementById('close-drawer-btn').addEventListener('click', function () { drawer.close(); });
+      var helpModal = document.getElementById('help-modal');
+      document.getElementById('help-modal-btn').addEventListener('click', function () { helpModal.showModal(); });
+      document.getElementById('close-help-btn').addEventListener('click', function () { helpModal.close(); });
+      document.getElementById('confirm-help-btn').addEventListener('click', function () { helpModal.close(); });
+    })();
+  </script>
+
+
+</body></html>

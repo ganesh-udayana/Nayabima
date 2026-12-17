@@ -1,0 +1,6 @@
+{
+  "name": "NyayaBima — Claim Intelligence",
+  "description": "Evidence-backed health insurance claim rejection analysis, policy clause verification, appeal letter studio, and IRDAI escalation guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

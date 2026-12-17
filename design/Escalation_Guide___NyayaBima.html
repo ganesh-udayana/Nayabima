@@ -1,0 +1,422 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escalation Guide — NyayaBima</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea2e75ea72687324===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F4EFE5',
+        'on-background': '#202B25',
+        'surface': '#FFFCF6',
+        'on-surface': '#202B25',
+        'surface-container': '#F5F0E6',
+        'on-surface-container': '#202B25',
+        'surface-container-high': '#ECE6DA',
+        'on-surface-variant': '#5E6057',
+        'secondary-text': '#77796F',
+        'border': '#E7E2D8',
+        'outline': '#77796F',
+        'outline-variant': '#E7E2D8',
+        'primary': '#245B66',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#1D4A53',
+        'primary-container': '#E4EFF1',
+        'on-primary-container': '#00363F',
+        'secondary': '#82977F',
+        'on-secondary': '#141F13',
+        'secondary-container': '#E8EFE7',
+        'on-secondary-container': '#233522',
+        'accent': '#C49A58',
+        'on-accent': '#281800',
+        'accent-container': '#F9F1E3',
+        'on-accent-container': '#432C00',
+        'verdict-green': '#287A50',
+        'on-verdict-green': '#FFFFFF',
+        'verdict-green-container': '#E6F4EC',
+        'on-verdict-green-container': '#003920',
+        'verdict-amber': '#C38A2D',
+        'on-verdict-amber': '#291800',
+        'verdict-amber-container': '#FDF3E1',
+        'on-verdict-amber-container': '#442B00',
+        'verdict-red': '#B94B45',
+        'on-verdict-red': '#FFFFFF',
+        'verdict-red-container': '#FBEAE9',
+        'on-verdict-red-container': '#640B0E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"STIX Two Text"', 'sans-serif'],
+        'headline': ['"STIX Two Text"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased overflow-x-hidden">
+  <div class="min-h-screen flex bg-background">
+    <!-- Persistent Left Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex w-64 bg-surface border-r border-border flex-col justify-between min-h-screen flex-shrink-0 transition-colors duration-state-change">
+      <div>
+        <div class="h-16 px-5 border-b border-border flex items-center justify-between gap-3">
+          <a href="../overview/Overview.html" class="flex items-center gap-3 min-w-0">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="flex-shrink-0">
+              <rect x="2" y="2" width="28" height="28" rx="6" fill="#245B66"></rect>
+              <path d="M16 7V25M10 12H22M10 12L8 18C8 19.6569 9.34315 21 11 21C12.6569 21 14 19.6569 14 18L12 12M22 12L20 18C20 19.6569 21.3431 21 23 21C24.6569 21 26 19.6569 26 18L24 12" stroke="#FFFCF6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="16" cy="7" r="2" fill="#C49A58"></circle>
+            </svg>
+            <div class="sidebar-label flex flex-col min-w-0">
+              <span class="font-headline text-headline-md text-on-surface leading-none">NyayaBima</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant mt-0.5">Claim Intelligence</span>
+            </div>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="p-3 flex flex-col gap-1">
+          <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">home</span>
+            <span class="sidebar-label">Overview</span>
+          </a>
+          <a href="../new-claim-analysis/NewClaimAnalysis.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">upload_file</span>
+            <span class="sidebar-label">New Claim Analysis</span>
+          </a>
+          <a href="../analysis-results/AnalysisResults.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">analytics</span>
+            <span class="sidebar-label">Analysis Results</span>
+          </a>
+          <a href="../policy-evidence/PolicyEvidence.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">policy</span>
+            <span class="sidebar-label">Policy Evidence</span>
+          </a>
+          <a href="../appeal-letter/AppealLetter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">edit_document</span>
+            <span class="sidebar-label">Appeal Letter</span>
+          </a>
+          <a href="../escalation-guide/EscalationGuide.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px] text-primary flex-shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">gavel</span>
+            <span class="sidebar-label">Escalation Guide</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-border">
+        <div class="sidebar-label bg-surface-container border border-border rounded-md p-3 flex flex-col gap-1.5">
+          <div class="flex items-center gap-1.5 text-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">info</span>
+            <span class="font-label text-label-md">Preparation Aid Only</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant">
+            NyayaBima helps prepare evidence-backed appeals. It does not provide legal advice.
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0 min-h-screen">
+      <header class="h-16 bg-surface border-b border-border px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="flex items-center gap-3 min-w-0">
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+          <button id="sidebar-collapse-btn" type="button" aria-label="Toggle sidebar" class="hidden lg:inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dock_to_right</span>
+          </button>
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="font-label text-label-md text-on-surface-variant hidden sm:inline">Workspace</span>
+            <span class="text-on-surface-variant hidden sm:inline" aria-hidden="true">/</span>
+            <span class="font-title text-title-sm text-on-surface">Escalation Guide</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-verdict-green-container text-on-verdict-green-container border border-verdict-green/20">
+            <span class="w-2 h-2 rounded-full bg-verdict-green" aria-hidden="true"></span>
+            <span class="font-label text-label-md">Session Active</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-border">
+            <span class="material-symbols-outlined text-[15px] text-primary" aria-hidden="true">shield_lock</span>
+            <span class="font-label text-label-md">Zero-Retention Privacy</span>
+          </span>
+          <button id="help-modal-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-border bg-surface text-on-surface hover:bg-surface-container transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">help_outline</span>
+            <span class="font-label text-label-md hidden sm:inline">Help</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 px-4 sm:px-6 lg:px-10 py-8 lg:py-10 max-w-[1160px] w-full mx-auto flex flex-col gap-8">
+        <!-- Header -->
+        <section class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-border pb-6">
+          <div>
+            <span class="font-mono text-mono-sm text-primary">INDIAN INSURANCE GRIEVANCE PATHWAY</span>
+            <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface mt-1" data-design-text-token="display-md">
+              Know what to do next.
+            </h1>
+            <p class="font-body text-body-lg text-on-surface-variant mt-1">
+              Follow the structured three-tier escalation route from your insurer&#39;s GRO to the Insurance Ombudsman.
+            </p>
+          </div>
+          <span class="font-mono text-mono-sm text-on-surface-variant bg-surface border border-border px-3 py-1.5 rounded">
+            Rules KB Verified Pathway
+          </span>
+        </section>
+
+        <!-- Escalation Progress Timeline -->
+        <section class="flex flex-col gap-6">
+          <!-- STEP 1: GRO -->
+          <article class="bg-surface border-2 border-primary rounded-lg p-6 flex flex-col gap-5">
+            <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-border pb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-mono text-mono-md flex-shrink-0">1</div>
+                <div>
+                  <span class="font-mono text-mono-sm text-primary">STEP 1 • CURRENT STAGE</span>
+                  <h2 class="font-headline text-headline-md text-on-surface">Insurer Grievance Redressal Officer (GRO)</h2>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-primary-container text-on-primary-container font-label text-label-md self-start sm:self-auto">
+                <span class="w-2 h-2 rounded-full bg-primary" aria-hidden="true"></span>
+                Current Stage
+              </span>
+            </header>
+
+            <p class="font-body text-body-md text-on-surface-variant">
+              Submit your formal appeal letter and supporting evidence directly to your insurer&#39;s designated Grievance Redressal Officer before escalating to external regulators.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div class="bg-surface-container border border-border rounded-md p-4 flex flex-col gap-2.5">
+                <h3 class="font-title text-title-sm text-on-surface">Action Checklist</h3>
+                <label class="flex items-start gap-2.5 font-body text-body-sm text-on-surface cursor-pointer">
+                  <input type="checkbox" checked class="mt-0.5 rounded border-border text-primary focus:ring-primary">
+                  <span>Export cited appeal letter from NyayaBima Appeal Studio</span>
+                </label>
+                <label class="flex items-start gap-2.5 font-body text-body-sm text-on-surface cursor-pointer">
+                  <input type="checkbox" class="mt-0.5 rounded border-border text-primary focus:ring-primary">
+                  <span>Attach prior policy continuity schedule &amp; treating doctor note</span>
+                </label>
+                <label class="flex items-start gap-2.5 font-body text-body-sm text-on-surface cursor-pointer">
+                  <input type="checkbox" class="mt-0.5 rounded border-border text-primary focus:ring-primary">
+                  <span>Send via registered GRO email &amp; retain acknowledgement number</span>
+                </label>
+              </div>
+
+              <div class="bg-surface-container border border-border rounded-md p-4 flex flex-col gap-2.5">
+                <h3 class="font-title text-title-sm text-on-surface">Required Documents &amp; Reference</h3>
+                <ul class="font-body text-body-sm text-on-surface-variant list-disc pl-4 flex flex-col gap-1">
+                  <li>Signed Appeal Representation Letter</li>
+                  <li>Copy of Claim Rejection Notice &amp; Policy Schedule</li>
+                  <li>Supporting clinical &amp; portability records</li>
+                </ul>
+                <p class="font-mono text-mono-sm text-on-surface-variant pt-1">
+                  Statutory response timelines apply per verified IRDAI Protection of Policyholders&#39; Interests Regulations.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- STEP 2: IRDAI Bima Bharosa -->
+          <article class="bg-surface border border-border rounded-lg p-6 flex flex-col gap-5">
+            <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-border pb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-surface-container border border-border text-on-surface flex items-center justify-center font-mono text-mono-md flex-shrink-0">2</div>
+                <div>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">STEP 2 • REGULATORY ESCALATION</span>
+                  <h2 class="font-headline text-headline-md text-on-surface">IRDAI Bima Bharosa Portal</h2>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container text-on-surface-variant border border-border font-label text-label-md self-start sm:self-auto">
+                Upcoming
+              </span>
+            </header>
+
+            <p class="font-body text-body-md text-on-surface-variant">
+              If the insurer&#39;s GRO does not resolve your grievance satisfactorily or fails to respond within the applicable regulatory window, register your complaint on IRDAI&#39;s centralized Bima Bharosa grievance portal.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div class="bg-surface-container border border-border rounded-md p-4 flex flex-col gap-2.5">
+                <h3 class="font-title text-title-sm text-on-surface">Action Checklist</h3>
+                <label class="flex items-start gap-2.5 font-body text-body-sm text-on-surface cursor-pointer">
+                  <input type="checkbox" class="mt-0.5 rounded border-border text-primary focus:ring-primary">
+                  <span>Keep GRO complaint reference number &amp; insurer reply ready</span>
+                </label>
+                <label class="flex items-start gap-2.5 font-body text-body-sm text-on-surface cursor-pointer">
+                  <input type="checkbox" class="mt-0.5 rounded border-border text-primary focus:ring-primary">
+                  <span>Upload appeal PDF and policy clause citations to Bima Bharosa</span>
+                </label>
+              </div>
+
+              <div class="bg-surface-container border border-border rounded-md p-4 flex flex-col justify-between gap-3">
+                <div>
+                  <h3 class="font-title text-title-sm text-on-surface">Official Portal Integration</h3>
+                  <p class="font-body text-body-sm text-on-surface-variant mt-1">IRDAI Integrated Grievance Management System</p>
+                </div>
+                <a href="https://bimabharosa.irdai.gov.in" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-label text-label-md text-primary hover:underline">
+                  <span>bimabharosa.irdai.gov.in (Official Portal)</span>
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">open_in_new</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- STEP 3: Insurance Ombudsman -->
+          <article class="bg-surface border border-border rounded-lg p-6 flex flex-col gap-5">
+            <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-border pb-4">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-surface-container border border-border text-on-surface flex items-center justify-center font-mono text-mono-md flex-shrink-0">3</div>
+                <div>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">STEP 3 • EXTERNAL DISPUTE RESOLUTION</span>
+                  <h2 class="font-headline text-headline-md text-on-surface">Insurance Ombudsman</h2>
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container text-on-surface-variant border border-border font-label text-label-md self-start sm:self-auto">
+                Upcoming
+              </span>
+            </header>
+
+            <p class="font-body text-body-md text-on-surface-variant">
+              An independent, quasi-judicial forum for resolving individual policyholder disputes against insurers without requiring legal representation.
+            </p>
+
+            <div class="bg-surface-container border border-border rounded-md p-4 flex flex-col gap-2">
+              <h3 class="font-title text-title-sm text-on-surface">Eligibility &amp; Submission Notes</h3>
+              <ul class="font-body text-body-sm text-on-surface-variant list-disc pl-4 flex flex-col gap-1.5">
+                <li>Prior representation to the insurer&#39;s GRO must be completed first.</li>
+                <li>File with the territorial Ombudsman office covering your residential address or insurer branch.</li>
+                <li>Consult the verified Rules KB / Insurance Ombudsman Rules for exact statutory filing deadlines and claim value limits.</li>
+              </ul>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer & Help Modal -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-drawer-title" class="bg-surface text-on-surface border-r border-border p-5 w-72 min-h-screen m-0 backdrop:bg-on-background/40">
+    <header class="flex items-center justify-between pb-4 border-b border-border">
+      <h2 id="mobile-drawer-title" class="font-headline text-headline-md text-on-surface">NyayaBima</h2>
+      <button id="close-drawer-btn" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="py-4 flex flex-col gap-1">
+      <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Overview</a>
+      <a href="../new-claim-analysis/NewClaimAnalysis.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">New Claim Analysis</a>
+      <a href="../analysis-results/AnalysisResults.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Analysis Results</a>
+      <a href="../policy-evidence/PolicyEvidence.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Policy Evidence</a>
+      <a href="../appeal-letter/AppealLetter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Appeal Letter</a>
+      <a href="../escalation-guide/EscalationGuide.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg">Escalation Guide</a>
+    </nav>
+  </dialog>
+
+  <dialog id="help-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="help-modal-title" class="bg-surface text-on-surface border border-border rounded-lg p-6 max-w-lg w-full shadow-lg backdrop:bg-on-background/40">
+    <header class="flex items-start justify-between gap-4 pb-4 border-b border-border">
+      <div>
+        <h2 id="help-modal-title" class="font-headline text-headline-md text-on-surface">Escalation Pathway</h2>
+        <p class="font-body text-body-sm text-on-surface-variant mt-1">Grievance redressal sequence in India.</p>
+      </div>
+      <button id="close-help-btn" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="py-4">
+      <p class="font-body text-body-md text-on-surface-variant">Always complete Step 1 (Insurer GRO) before escalating to IRDAI Bima Bharosa or the Insurance Ombudsman, as external forums require proof of prior insurer representation.</p>
+    </div>
+    <footer class="flex justify-end pt-3 border-t border-border">
+      <button id="confirm-help-btn" type="button" class="px-4 py-2 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg cursor-pointer">Understood</button>
+    </footer>
+  </dialog>
+
+  <script>
+    (function () {
+      var sidebar = document.getElementById('app-sidebar');
+      var collapseBtn = document.getElementById('sidebar-collapse-btn');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', function () {
+          var collapsed = sidebar.classList.toggle('w-20');
+          sidebar.classList.toggle('w-64', !collapsed);
+          sidebar.querySelectorAll('.sidebar-label').forEach(function (el) { el.classList.toggle('hidden', collapsed); });
+        });
+      }
+      var drawer = document.getElementById('mobile-nav-drawer');
+      document.getElementById('mobile-menu-btn').addEventListener('click', function () { drawer.showModal(); });
+      document.getElementById('close-drawer-btn').addEventListener('click', function () { drawer.close(); });
+      var helpModal = document.getElementById('help-modal');
+      document.getElementById('help-modal-btn').addEventListener('click', function () { helpModal.showModal(); });
+      document.getElementById('close-help-btn').addEventListener('click', function () { helpModal.close(); });
+      document.getElementById('confirm-help-btn').addEventListener('click', function () { helpModal.close(); });
+    })();
+  </script>
+
+
+</body></html>

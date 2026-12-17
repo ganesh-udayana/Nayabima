@@ -1,0 +1,489 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overview — NyayaBima</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea2e75ea72687324===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F4EFE5',
+        'on-background': '#202B25',
+        'surface': '#FFFCF6',
+        'on-surface': '#202B25',
+        'surface-container': '#F5F0E6',
+        'on-surface-container': '#202B25',
+        'surface-container-high': '#ECE6DA',
+        'on-surface-variant': '#5E6057',
+        'secondary-text': '#77796F',
+        'border': '#E7E2D8',
+        'outline': '#77796F',
+        'outline-variant': '#E7E2D8',
+        'primary': '#245B66',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#1D4A53',
+        'primary-container': '#E4EFF1',
+        'on-primary-container': '#00363F',
+        'secondary': '#82977F',
+        'on-secondary': '#141F13',
+        'secondary-container': '#E8EFE7',
+        'on-secondary-container': '#233522',
+        'accent': '#C49A58',
+        'on-accent': '#281800',
+        'accent-container': '#F9F1E3',
+        'on-accent-container': '#432C00',
+        'verdict-green': '#287A50',
+        'on-verdict-green': '#FFFFFF',
+        'verdict-green-container': '#E6F4EC',
+        'on-verdict-green-container': '#003920',
+        'verdict-amber': '#C38A2D',
+        'on-verdict-amber': '#291800',
+        'verdict-amber-container': '#FDF3E1',
+        'on-verdict-amber-container': '#442B00',
+        'verdict-red': '#B94B45',
+        'on-verdict-red': '#FFFFFF',
+        'verdict-red-container': '#FBEAE9',
+        'on-verdict-red-container': '#640B0E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"STIX Two Text"', 'sans-serif'],
+        'headline': ['"STIX Two Text"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes scanPulse {
+      0%, 100% { opacity: 0.45; transform: translateY(0px); }
+      50% { opacity: 1; transform: translateY(84px); }
+    }
+    .animate-float-slow { animation: floatSlow 5s ease-in-out infinite; }
+    .animate-scan-line { animation: scanPulse 4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-float-slow, .animate-scan-line { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased overflow-x-hidden">
+  <div class="min-h-screen flex bg-background">
+    <!-- Persistent Left Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex w-64 bg-surface border-r border-border flex-col justify-between min-h-screen flex-shrink-0 transition-colors duration-state-change">
+      <div>
+        <!-- Brand Header -->
+        <div class="h-16 px-5 border-b border-border flex items-center justify-between gap-3">
+          <a href="../overview/Overview.html" class="flex items-center gap-3 min-w-0">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="flex-shrink-0">
+              <rect x="2" y="2" width="28" height="28" rx="6" fill="#245B66"></rect>
+              <path d="M16 7V25M10 12H22M10 12L8 18C8 19.6569 9.34315 21 11 21C12.6569 21 14 19.6569 14 18L12 12M22 12L20 18C20 19.6569 21.3431 21 23 21C24.6569 21 26 19.6569 26 18L24 12" stroke="#FFFCF6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="16" cy="7" r="2" fill="#C49A58"></circle>
+            </svg>
+            <div class="sidebar-label flex flex-col min-w-0">
+              <span class="font-headline text-headline-md text-on-surface leading-none">NyayaBima</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant mt-0.5">Claim Intelligence</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav aria-label="Primary navigation" class="p-3 flex flex-col gap-1">
+          <a href="../overview/Overview.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px] text-primary flex-shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+            <span class="sidebar-label">Overview</span>
+          </a>
+          <a href="../new-claim-analysis/NewClaimAnalysis.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">upload_file</span>
+            <span class="sidebar-label">New Claim Analysis</span>
+          </a>
+          <a href="../analysis-results/AnalysisResults.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">analytics</span>
+            <span class="sidebar-label">Analysis Results</span>
+          </a>
+          <a href="../policy-evidence/PolicyEvidence.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">policy</span>
+            <span class="sidebar-label">Policy Evidence</span>
+          </a>
+          <a href="../appeal-letter/AppealLetter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">edit_document</span>
+            <span class="sidebar-label">Appeal Letter</span>
+          </a>
+          <a href="../escalation-guide/EscalationGuide.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">gavel</span>
+            <span class="sidebar-label">Escalation Guide</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Session Disclaimer Footer -->
+      <div class="p-4 border-t border-border">
+        <div class="sidebar-label bg-surface-container border border-border rounded-md p-3 flex flex-col gap-1.5">
+          <div class="flex items-center gap-1.5 text-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">info</span>
+            <span class="font-label text-label-md">Preparation Aid Only</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant">
+            NyayaBima helps prepare evidence-backed appeals. It does not provide legal advice.
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0 min-h-screen">
+      <!-- Top Navigation Bar -->
+      <header class="h-16 bg-surface border-b border-border px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="flex items-center gap-3 min-w-0">
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+          <button id="sidebar-collapse-btn" type="button" aria-label="Toggle sidebar" class="hidden lg:inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dock_to_right</span>
+          </button>
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="font-label text-label-md text-on-surface-variant hidden sm:inline">Workspace</span>
+            <span class="text-on-surface-variant hidden sm:inline" aria-hidden="true">/</span>
+            <span class="font-title text-title-sm text-on-surface">Overview</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-verdict-green-container text-on-verdict-green-container border border-verdict-green/20">
+            <span class="w-2 h-2 rounded-full bg-verdict-green" aria-hidden="true"></span>
+            <span class="font-label text-label-md">Session Active</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-border">
+            <span class="material-symbols-outlined text-[15px] text-primary" aria-hidden="true">shield_lock</span>
+            <span class="font-label text-label-md">Zero-Retention Privacy</span>
+          </span>
+          <button id="help-modal-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-border bg-surface text-on-surface hover:bg-surface-container transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">help_outline</span>
+            <span class="font-label text-label-md hidden sm:inline">Help</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 px-4 sm:px-6 lg:px-10 py-8 lg:py-10 max-w-[1160px] w-full mx-auto flex flex-col gap-10">
+        <!-- Hero Section -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center bg-surface border border-border rounded-lg p-6 sm:p-8 lg:p-10">
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-primary-container text-on-primary-container border border-primary/20">
+                <span class="material-symbols-outlined text-[15px] text-primary" aria-hidden="true">manage_search</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">RAG-Powered Analysis</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-secondary-container text-on-secondary-container border border-secondary/30">
+                <span class="material-symbols-outlined text-[15px] text-on-secondary-container" aria-hidden="true">verified_user</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Privacy-First Processing</span>
+              </span>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                Your claim was rejected. Your right to understand it wasn&#39;t.
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Turn complicated insurance policies into clear answers, evidence-backed appeals, and actionable next steps.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <!-- COMPONENT: button-primary -->
+              <a href="../new-claim-analysis/NewClaimAnalysis.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Analyse My Claim</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#how-it-works" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-surface text-primary border border-primary hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface transition-colors duration-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore How It Works</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Editorial Document Intelligence Visual -->
+          <div class="lg:col-span-5">
+            <div class="relative bg-surface-container border border-border rounded-lg p-5 sm:p-6 overflow-hidden">
+              <div class="flex items-center justify-between pb-3 mb-4 border-b border-border">
+                <span class="font-mono text-mono-sm text-on-surface-variant">DOCUMENT INTELLIGENCE PREVIEW</span>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-accent-container text-on-accent-container font-mono text-mono-sm">IRDAI-Aligned</span>
+              </div>
+
+              <!-- Animated Policy & Rejection Cards -->
+              <div class="relative flex flex-col gap-3">
+                <!-- Policy Document Card -->
+                <div class="bg-surface border border-border rounded-md p-4 shadow-sm relative overflow-hidden">
+                  <div class="animate-scan-line absolute left-0 right-0 h-0.5 bg-accent/50 pointer-events-none z-0" aria-hidden="true"></div>
+                  <div class="relative z-10 flex items-center justify-between gap-2 mb-2">
+                    <div class="flex items-center gap-2 min-w-0">
+                      <span class="material-symbols-outlined text-[18px] text-primary flex-shrink-0" aria-hidden="true">description</span>
+                      <span class="font-title text-title-sm text-on-surface truncate">Health_Policy_Wording.pdf</span>
+                    </div>
+                    <span class="font-mono text-mono-sm text-primary bg-primary-container px-2 py-0.5 rounded flex-shrink-0">Page 14</span>
+                  </div>
+                  <p class="relative z-10 font-body text-body-sm text-on-surface-variant">
+                    <span class="bg-accent-container text-on-accent-container px-1 rounded-sm font-semibold">Clause 4.1(b)</span> — Continuous coverage portability credit from prior insurer applies toward waiting period computation.
+                  </p>
+                </div>
+
+                <!-- Connector Pill -->
+                <div class="flex items-center justify-center">
+                  <div class="animate-float-slow inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary text-on-primary shadow-sm">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">hub</span>
+                    <span class="font-mono text-mono-sm">Cross-verifying 2 documents</span>
+                  </div>
+                </div>
+
+                <!-- Rejection Letter Card -->
+                <div class="bg-surface border border-border rounded-md p-4 shadow-sm">
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <div class="flex items-center gap-2">
+                      <span class="material-symbols-outlined text-[18px] text-verdict-red" aria-hidden="true">gavel</span>
+                      <span class="font-title text-title-sm text-on-surface">Claim_Rejection_Notice.pdf</span>
+                    </div>
+                    <span class="font-mono text-mono-sm text-on-verdict-amber-container bg-verdict-amber-container px-2 py-0.5 rounded">Amber Verdict</span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant">
+                    Ground cited: Pre-existing condition waiting period. Portability records may rebut exclusion.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Three Feature Highlights -->
+        <section class="flex flex-col gap-5">
+          <div class="flex items-baseline justify-between gap-4">
+            <h2 class="font-headline text-headline-lg text-on-surface">Built for clarity under pressure</h2>
+            <span class="font-mono text-mono-sm text-on-surface-variant hidden sm:inline">EVIDENCE-FIRST ARCHITECTURE</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- Feature 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-border rounded-md p-6 flex flex-col gap-3 h-full">
+              <div class="w-10 h-10 rounded bg-primary-container text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">translate</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Understand Your Rejection.</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Decode dense TPA and insurer rejection letters into plain English so you know exactly which clause was invoked and why.
+              </p>
+            </article>
+
+            <!-- Feature 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-border rounded-md p-6 flex flex-col gap-3 h-full">
+              <div class="w-10 h-10 rounded bg-secondary-container text-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">find_in_page</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Find Evidence in Your Policy.</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Hybrid retrieval surfaces exact policy clauses with verified page numbers—distinguishing arguments for and against your appeal.
+              </p>
+            </article>
+
+            <!-- Feature 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-border rounded-md p-6 flex flex-col gap-3 h-full">
+              <div class="w-10 h-10 rounded bg-accent-container text-on-accent-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">article</span>
+              </div>
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Prepare Your Appeal.</h3>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Generate a structured, citation-backed appeal letter ready for PDF or DOCX export, paired with a step-by-step IRDAI escalation path.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Three-Step Process -->
+        <section id="how-it-works" class="bg-surface border border-border rounded-lg p-6 sm:p-8 flex flex-col gap-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-border pb-4">
+            <div>
+              <h2 class="font-headline text-headline-lg text-on-surface">How NyayaBima works</h2>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Three structured stages from raw PDFs to an evidence-backed escalation plan.</p>
+            </div>
+            <a href="../new-claim-analysis/NewClaimAnalysis.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:underline">
+              <span>Start Document Upload</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-primary">STEP 1</span>
+                <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">upload_file</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface">Upload Documents</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">
+                Provide your Health Insurance Policy PDF and Claim Rejection Letter PDF in a private, zero-retention session.
+              </p>
+            </div>
+
+            <div class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-primary">STEP 2</span>
+                <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">hub</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface">AI Evidence Analysis</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">
+                RAG splits your policy into indexed clauses, matches rejection grounds, and weighs supporting vs. opposing evidence.
+              </p>
+            </div>
+
+            <div class="bg-surface-container border border-border rounded-md p-5 flex flex-col gap-2">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-primary">STEP 3</span>
+                <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">edit_document</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface">Appeal Preparation</h3>
+              <p class="font-body text-body-sm text-on-surface-variant">
+                Review your Green, Amber, or Red verdict, refine your cited appeal letter, and follow GRO to Ombudsman steps.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-drawer-title" class="bg-surface text-on-surface border-r border-border p-5 w-72 min-h-screen m-0 backdrop:bg-on-background/40">
+    <header class="flex items-center justify-between pb-4 border-b border-border">
+      <h2 id="mobile-drawer-title" class="font-headline text-headline-md text-on-surface">NyayaBima</h2>
+      <button id="close-drawer-btn" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="py-4 flex flex-col gap-1">
+      <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg">Overview</a>
+      <a href="../new-claim-analysis/NewClaimAnalysis.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">New Claim Analysis</a>
+      <a href="../analysis-results/AnalysisResults.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Analysis Results</a>
+      <a href="../policy-evidence/PolicyEvidence.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Policy Evidence</a>
+      <a href="../appeal-letter/AppealLetter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Appeal Letter</a>
+      <a href="../escalation-guide/EscalationGuide.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Escalation Guide</a>
+    </nav>
+  </dialog>
+
+  <!-- Help & Privacy Modal -->
+  <dialog id="help-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="help-modal-title" class="bg-surface text-on-surface border border-border rounded-lg p-6 max-w-lg w-full shadow-lg backdrop:bg-on-background/40">
+    <header class="flex items-start justify-between gap-4 pb-4 border-b border-border">
+      <div>
+        <h2 id="help-modal-title" class="font-headline text-headline-md text-on-surface">About NyayaBima Session</h2>
+        <p class="font-body text-body-sm text-on-surface-variant mt-1">Evidence-backed claim appeal preparation for Indian policyholders.</p>
+      </div>
+      <button id="close-help-btn" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="py-4 flex flex-col gap-3">
+      <p class="font-body text-body-md text-on-surface-variant">
+        NyayaBima uses Retrieval-Augmented Generation (RAG) to cross-check your rejection letter against your exact policy wording. All citations link back to verified page and clause numbers.
+      </p>
+      <p class="font-body text-body-sm text-on-surface-variant bg-surface-container border border-border rounded p-3">
+        <strong>Important:</strong> This platform is a preparation aid, not legal advice. No user accounts or claim histories are stored after your session ends.
+      </p>
+    </div>
+    <footer class="flex justify-end pt-3 border-t border-border">
+      <button id="confirm-help-btn" type="button" class="px-4 py-2 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg cursor-pointer">Understood</button>
+    </footer>
+  </dialog>
+
+  <script>
+    (function () {
+      var sidebar = document.getElementById('app-sidebar');
+      var collapseBtn = document.getElementById('sidebar-collapse-btn');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', function () {
+          var collapsed = sidebar.classList.toggle('w-20');
+          sidebar.classList.toggle('w-64', !collapsed);
+          var labels = sidebar.querySelectorAll('.sidebar-label');
+          labels.forEach(function (el) { el.classList.toggle('hidden', collapsed); });
+        });
+      }
+      var drawer = document.getElementById('mobile-nav-drawer');
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var closeDrawer = document.getElementById('close-drawer-btn');
+      if (mobileBtn && drawer) mobileBtn.addEventListener('click', function () { drawer.showModal(); });
+      if (closeDrawer && drawer) closeDrawer.addEventListener('click', function () { drawer.close(); });
+
+      var helpModal = document.getElementById('help-modal');
+      var helpBtn = document.getElementById('help-modal-btn');
+      var closeHelp = document.getElementById('close-help-btn');
+      var confirmHelp = document.getElementById('confirm-help-btn');
+      if (helpBtn && helpModal) helpBtn.addEventListener('click', function () { helpModal.showModal(); });
+      if (closeHelp && helpModal) closeHelp.addEventListener('click', function () { helpModal.close(); });
+      if (confirmHelp && helpModal) confirmHelp.addEventListener('click', function () { helpModal.close(); });
+    })();
+  </script>
+
+
+</body></html>

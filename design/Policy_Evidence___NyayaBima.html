@@ -1,0 +1,511 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Policy Evidence — NyayaBima</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea2e75ea72687324===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F4EFE5',
+        'on-background': '#202B25',
+        'surface': '#FFFCF6',
+        'on-surface': '#202B25',
+        'surface-container': '#F5F0E6',
+        'on-surface-container': '#202B25',
+        'surface-container-high': '#ECE6DA',
+        'on-surface-variant': '#5E6057',
+        'secondary-text': '#77796F',
+        'border': '#E7E2D8',
+        'outline': '#77796F',
+        'outline-variant': '#E7E2D8',
+        'primary': '#245B66',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#1D4A53',
+        'primary-container': '#E4EFF1',
+        'on-primary-container': '#00363F',
+        'secondary': '#82977F',
+        'on-secondary': '#141F13',
+        'secondary-container': '#E8EFE7',
+        'on-secondary-container': '#233522',
+        'accent': '#C49A58',
+        'on-accent': '#281800',
+        'accent-container': '#F9F1E3',
+        'on-accent-container': '#432C00',
+        'verdict-green': '#287A50',
+        'on-verdict-green': '#FFFFFF',
+        'verdict-green-container': '#E6F4EC',
+        'on-verdict-green-container': '#003920',
+        'verdict-amber': '#C38A2D',
+        'on-verdict-amber': '#291800',
+        'verdict-amber-container': '#FDF3E1',
+        'on-verdict-amber-container': '#442B00',
+        'verdict-red': '#B94B45',
+        'on-verdict-red': '#FFFFFF',
+        'verdict-red-container': '#FBEAE9',
+        'on-verdict-red-container': '#640B0E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"STIX Two Text"', 'sans-serif'],
+        'headline': ['"STIX Two Text"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased overflow-x-hidden">
+  <div class="min-h-screen flex bg-background">
+    <!-- Persistent Left Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex w-64 bg-surface border-r border-border flex-col justify-between min-h-screen flex-shrink-0 transition-colors duration-state-change">
+      <div>
+        <div class="h-16 px-5 border-b border-border flex items-center justify-between gap-3">
+          <a href="../overview/Overview.html" class="flex items-center gap-3 min-w-0">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="flex-shrink-0">
+              <rect x="2" y="2" width="28" height="28" rx="6" fill="#245B66"></rect>
+              <path d="M16 7V25M10 12H22M10 12L8 18C8 19.6569 9.34315 21 11 21C12.6569 21 14 19.6569 14 18L12 12M22 12L20 18C20 19.6569 21.3431 21 23 21C24.6569 21 26 19.6569 26 18L24 12" stroke="#FFFCF6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="16" cy="7" r="2" fill="#C49A58"></circle>
+            </svg>
+            <div class="sidebar-label flex flex-col min-w-0">
+              <span class="font-headline text-headline-md text-on-surface leading-none">NyayaBima</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant mt-0.5">Claim Intelligence</span>
+            </div>
+          </a>
+        </div>
+
+        <nav aria-label="Primary navigation" class="p-3 flex flex-col gap-1">
+          <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">home</span>
+            <span class="sidebar-label">Overview</span>
+          </a>
+          <a href="../new-claim-analysis/NewClaimAnalysis.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">upload_file</span>
+            <span class="sidebar-label">New Claim Analysis</span>
+          </a>
+          <a href="../analysis-results/AnalysisResults.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">analytics</span>
+            <span class="sidebar-label">Analysis Results</span>
+          </a>
+          <a href="../policy-evidence/PolicyEvidence.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px] text-primary flex-shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">policy</span>
+            <span class="sidebar-label">Policy Evidence</span>
+          </a>
+          <a href="../appeal-letter/AppealLetter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">edit_document</span>
+            <span class="sidebar-label">Appeal Letter</span>
+          </a>
+          <a href="../escalation-guide/EscalationGuide.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px] flex-shrink-0" aria-hidden="true">gavel</span>
+            <span class="sidebar-label">Escalation Guide</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-border">
+        <div class="sidebar-label bg-surface-container border border-border rounded-md p-3 flex flex-col gap-1.5">
+          <div class="flex items-center gap-1.5 text-primary">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">info</span>
+            <span class="font-label text-label-md">Preparation Aid Only</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant">
+            NyayaBima helps prepare evidence-backed appeals. It does not provide legal advice.
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0 min-h-screen">
+      <header class="h-16 bg-surface border-b border-border px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="flex items-center gap-3 min-w-0">
+          <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+          <button id="sidebar-collapse-btn" type="button" aria-label="Toggle sidebar" class="hidden lg:inline-flex items-center justify-center w-9 h-9 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dock_to_right</span>
+          </button>
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="font-label text-label-md text-on-surface-variant hidden sm:inline">Workspace</span>
+            <span class="text-on-surface-variant hidden sm:inline" aria-hidden="true">/</span>
+            <span class="font-title text-title-sm text-on-surface">Policy Evidence Explorer</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-verdict-green-container text-on-verdict-green-container border border-verdict-green/20">
+            <span class="w-2 h-2 rounded-full bg-verdict-green" aria-hidden="true"></span>
+            <span class="font-label text-label-md">Session Active</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant border border-border">
+            <span class="material-symbols-outlined text-[15px] text-primary" aria-hidden="true">shield_lock</span>
+            <span class="font-label text-label-md">Zero-Retention Privacy</span>
+          </span>
+          <button id="help-modal-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-border bg-surface text-on-surface hover:bg-surface-container transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">help_outline</span>
+            <span class="font-label text-label-md hidden sm:inline">Help</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 px-4 sm:px-6 lg:px-10 py-8 max-w-[1160px] w-full mx-auto flex flex-col gap-6">
+        <!-- Header & RAG Retrieval Pipeline Strip -->
+        <section class="flex flex-col gap-4 border-b border-border pb-5">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface">Policy Evidence Explorer</h1>
+              <p class="font-body text-body-md text-on-surface-variant mt-1">Inspect verified policy clauses alongside exact PDF page citations.</p>
+            </div>
+            <button id="toggle-threshold-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-border bg-surface text-on-surface-variant hover:bg-surface-container font-label text-label-md cursor-pointer self-start sm:self-auto">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">tune</span>
+              <span>Test Low-Confidence Fallback</span>
+            </button>
+          </div>
+
+          <!-- Compact RAG Retrieval Pipeline Visualization -->
+          <div class="bg-surface border border-border rounded-md px-4 py-3 flex flex-wrap items-center gap-2 text-on-surface">
+            <span class="font-mono text-mono-sm text-on-surface-variant mr-1">RAG PIPELINE:</span>
+            <span class="px-2.5 py-1 rounded bg-surface-container border border-border font-mono text-mono-sm">User Query</span>
+            <span class="material-symbols-outlined text-[16px] text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            <span class="px-2.5 py-1 rounded bg-surface-container border border-border font-mono text-mono-sm">Hybrid Search</span>
+            <span class="material-symbols-outlined text-[16px] text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            <span class="px-2.5 py-1 rounded bg-surface-container border border-border font-mono text-mono-sm">Re-ranking</span>
+            <span class="material-symbols-outlined text-[16px] text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            <span class="px-2.5 py-1 rounded bg-primary-container text-on-primary-container border border-primary/20 font-mono text-mono-sm">Top 5 Evidence Chunks</span>
+            <span class="material-symbols-outlined text-[16px] text-on-surface-variant" aria-hidden="true">arrow_forward</span>
+            <span class="px-2.5 py-1 rounded bg-verdict-green-container text-on-verdict-green-container border border-verdict-green/20 font-mono text-mono-sm">Verified Citations</span>
+          </div>
+        </section>
+
+        <!-- Low-Confidence Threshold Fallback Banner (Hidden by default) -->
+        <div id="low-confidence-banner" hidden role="status" class="bg-verdict-amber-container border border-verdict-amber/30 rounded-md p-4 flex items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px] text-verdict-amber" aria-hidden="true">warning</span>
+            <p class="font-title text-title-sm text-on-verdict-amber-container">Not enough information in the provided documents to answer this.</p>
+          </div>
+          <button id="restore-evidence-btn" type="button" class="font-label text-label-md text-on-verdict-amber-container underline cursor-pointer">Restore Verified Results</button>
+        </div>
+
+        <!-- Two-Column Document Intelligence Workspace -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- LEFT PANEL: PDF Policy Viewer -->
+          <div class="lg:col-span-6 bg-surface border border-border rounded-lg flex flex-col overflow-hidden">
+            <!-- Viewer Toolbar -->
+            <div class="bg-surface-container border-b border-border px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">picture_as_pdf</span>
+                <span class="font-title text-title-sm text-on-surface">Policy_Wording_2025.pdf</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="prev-page-btn" type="button" aria-label="Previous page" class="w-7 h-7 rounded border border-border bg-surface text-on-surface hover:bg-surface-container-high flex items-center justify-center cursor-pointer">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+                </button>
+                <span id="page-indicator" class="font-mono text-mono-sm text-on-surface tabular-nums px-1.5">Page 14 of 42</span>
+                <button id="next-page-btn" type="button" aria-label="Next page" class="w-7 h-7 rounded border border-border bg-surface text-on-surface hover:bg-surface-container-high flex items-center justify-center cursor-pointer">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Search & Zoom Bar -->
+            <div class="px-4 py-2.5 border-b border-border bg-surface flex items-center justify-between gap-3">
+              <div class="relative flex-1">
+                <span class="material-symbols-outlined text-[16px] text-on-surface-variant absolute left-2.5 top-2" aria-hidden="true">search</span>
+                <input id="pdf-search-input" type="search" placeholder="Search within policy PDF..." aria-label="Search within policy PDF" class="w-full pl-8 pr-3 py-1 text-body-sm bg-surface-container border border-border rounded text-on-surface focus:border-primary focus:ring-0">
+              </div>
+              <div class="flex items-center gap-1 flex-shrink-0">
+                <button id="zoom-out-btn" type="button" aria-label="Zoom out" class="w-7 h-7 rounded border border-border bg-surface text-on-surface-variant hover:bg-surface-container flex items-center justify-center cursor-pointer">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">remove</span>
+                </button>
+                <span id="zoom-label" class="font-mono text-mono-sm text-on-surface-variant px-1.5 tabular-nums">100%</span>
+                <button id="zoom-in-btn" type="button" aria-label="Zoom in" class="w-7 h-7 rounded border border-border bg-surface text-on-surface-variant hover:bg-surface-container flex items-center justify-center cursor-pointer">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Document Page Preview -->
+            <div class="p-6 bg-surface-container-high">
+              <div id="pdf-page-sheet" class="bg-surface border border-border rounded shadow-sm p-6 sm:p-8 flex flex-col gap-4 transition-transform duration-150 origin-top">
+                <div class="flex items-center justify-between border-b border-border pb-2">
+                  <span class="font-mono text-mono-sm text-on-surface-variant">SECTION IV — STANDARD EXCLUSIONS</span>
+                  <span id="sheet-page-num" class="font-mono text-mono-sm text-on-surface-variant">Page 14</span>
+                </div>
+                <h3 id="sheet-heading" class="font-headline text-headline-md text-on-surface">4.1 Pre-Existing Diseases (Code – Excl01)</h3>
+                <p class="font-body text-body-sm text-on-surface-variant leading-relaxed">
+                  a) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer.
+                </p>
+                <p class="font-body text-body-sm text-on-surface leading-relaxed bg-accent-container/70 border-l-2 border-accent p-3 rounded-r">
+                  <strong>b) Portability Credit:</strong> In case of enhancement of sum insured or porting from another Indian general/health insurer, the waiting period already served under the previous continuous policy shall be credited toward Clause 4.1(a).
+                </p>
+                <p class="font-body text-body-sm text-on-surface-variant leading-relaxed">
+                  c) Coverage under the policy after the expiry of 36 months for any pre-existing disease is subject to the same being declared at the time of application and accepted by the Company.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT PANEL: Relevant Evidence Cards -->
+          <div id="evidence-panel" class="lg:col-span-6 flex flex-col gap-4">
+            <!-- Filter Tabs -->
+            <div role="tablist" aria-label="Filter evidence polarity" class="flex items-center gap-4 border-b border-border">
+              <button type="button" role="tab" aria-selected="true" data-filter="all" class="ev-tab pb-2.5 border-b-2 border-primary text-primary font-label text-label-md cursor-pointer">All Evidence (3)</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="appeal" class="ev-tab pb-2.5 border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-label text-label-md cursor-pointer">Supporting Appeal (2)</button>
+              <button type="button" role="tab" aria-selected="false" data-filter="rejection" class="ev-tab pb-2.5 border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-label text-label-md cursor-pointer">Supporting Rejection (1)</button>
+            </div>
+
+            <!-- Evidence Card 1 (Supporting Appeal) -->
+            <article data-polarity="appeal" data-page="14" class="evidence-card bg-surface border border-border hover:border-primary rounded-md p-5 flex flex-col gap-3 transition-colors duration-state-change cursor-pointer">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-mono-sm px-2 py-0.5 rounded bg-primary-container text-on-primary-container">Clause 4.1(b)</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">Page 14</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">• High Relevance</span>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-verdict-green-container text-on-verdict-green-container font-label text-label-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-verdict-green" aria-hidden="true"></span>
+                  Supporting Appeal
+                </span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface">Portability Credit for Continuous Coverage</h3>
+              <blockquote class="font-body text-body-sm text-on-surface bg-surface-container border border-border rounded p-3">
+                “...the waiting period already served under the previous continuous policy shall be credited toward Clause 4.1(a).”
+              </blockquote>
+              <p class="font-body text-body-sm text-on-surface-variant">
+                <strong>Why this matters:</strong> If prior coverage exceeded 36 months without break, the waiting period exclusion cannot be enforced.
+              </p>
+            </article>
+
+            <!-- Evidence Card 2 (Supporting Appeal) -->
+            <article data-polarity="appeal" data-page="22" class="evidence-card bg-surface border border-border hover:border-primary rounded-md p-5 flex flex-col gap-3 transition-colors duration-state-change cursor-pointer">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-mono-sm px-2 py-0.5 rounded bg-primary-container text-on-primary-container">Clause 6.4</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">Page 22</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">• High Relevance</span>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-verdict-green-container text-on-verdict-green-container font-label text-label-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-verdict-green" aria-hidden="true"></span>
+                  Supporting Appeal
+                </span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface">Direct Medical Nexus Requirement</h3>
+              <blockquote class="font-body text-body-sm text-on-surface bg-surface-container border border-border rounded p-3">
+                “An exclusion under Section IV applies only where the proximate cause of hospitalization is directly attributable to the excluded condition.”
+              </blockquote>
+              <p class="font-body text-body-sm text-on-surface-variant">
+                <strong>Why this matters:</strong> Incidental mention of hypertension in clinical notes does not automatically establish causation for an acute admission.
+              </p>
+            </article>
+
+            <!-- Evidence Card 3 (Supporting Rejection) -->
+            <article data-polarity="rejection" data-page="14" class="evidence-card bg-surface border border-border hover:border-primary rounded-md p-5 flex flex-col gap-3 transition-colors duration-state-change cursor-pointer">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-mono-sm px-2 py-0.5 rounded bg-surface-container text-on-surface-variant border border-border">Clause 4.1(a)</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">Page 14</span>
+                  <span class="font-mono text-mono-sm text-on-surface-variant">• Direct Match</span>
+                </div>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-verdict-red-container text-on-verdict-red-container font-label text-label-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-verdict-red" aria-hidden="true"></span>
+                  Supporting Rejection
+                </span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface">Standard 36-Month PED Waiting Period</h3>
+              <blockquote class="font-body text-body-sm text-on-surface bg-surface-container border border-border rounded p-3">
+                “Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months...”
+              </blockquote>
+              <p class="font-body text-body-sm text-on-surface-variant">
+                <strong>Why this matters:</strong> This is the primary clause the insurer invoked; it remains valid unless portability credit or non-nexus is demonstrated.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer & Help Modal -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="mobile-drawer-title" class="bg-surface text-on-surface border-r border-border p-5 w-72 min-h-screen m-0 backdrop:bg-on-background/40">
+    <header class="flex items-center justify-between pb-4 border-b border-border">
+      <h2 id="mobile-drawer-title" class="font-headline text-headline-md text-on-surface">NyayaBima</h2>
+      <button id="close-drawer-btn" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav class="py-4 flex flex-col gap-1">
+      <a href="../overview/Overview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Overview</a>
+      <a href="../new-claim-analysis/NewClaimAnalysis.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">New Claim Analysis</a>
+      <a href="../analysis-results/AnalysisResults.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Analysis Results</a>
+      <a href="../policy-evidence/PolicyEvidence.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg">Policy Evidence</a>
+      <a href="../appeal-letter/AppealLetter.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Appeal Letter</a>
+      <a href="../escalation-guide/EscalationGuide.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:bg-surface-container font-label text-label-lg">Escalation Guide</a>
+    </nav>
+  </dialog>
+
+  <dialog id="help-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="help-modal-title" class="bg-surface text-on-surface border border-border rounded-lg p-6 max-w-lg w-full shadow-lg backdrop:bg-on-background/40">
+    <header class="flex items-start justify-between gap-4 pb-4 border-b border-border">
+      <div>
+        <h2 id="help-modal-title" class="font-headline text-headline-md text-on-surface">Evidence Explorer Guide</h2>
+        <p class="font-body text-body-sm text-on-surface-variant mt-1">How citations link to your policy PDF.</p>
+      </div>
+      <button id="close-help-btn" type="button" aria-label="Close dialog" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container cursor-pointer">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <div class="py-4">
+      <p class="font-body text-body-md text-on-surface-variant">Click any evidence card on the right to jump the policy viewer to the exact page where that clause appears. NyayaBima never fabricates page numbers or clause IDs.</p>
+    </div>
+    <footer class="flex justify-end pt-3 border-t border-border">
+      <button id="confirm-help-btn" type="button" class="px-4 py-2 rounded bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg cursor-pointer">Understood</button>
+    </footer>
+  </dialog>
+
+  <script>
+    (function () {
+      var currentPage = 14;
+      var zoom = 100;
+
+      function setPage(p) {
+        currentPage = Math.max(1, Math.min(42, p));
+        document.getElementById('page-indicator').textContent = 'Page ' + currentPage + ' of 42';
+        document.getElementById('sheet-page-num').textContent = 'Page ' + currentPage;
+        if (currentPage === 22) {
+          document.getElementById('sheet-heading').textContent = '6.4 Proximate Cause & Direct Medical Nexus';
+        } else {
+          document.getElementById('sheet-heading').textContent = '4.1 Pre-Existing Diseases (Code \u2013 Excl01)';
+        }
+      }
+
+      document.getElementById('prev-page-btn').addEventListener('click', function () { setPage(currentPage - 1); });
+      document.getElementById('next-page-btn').addEventListener('click', function () { setPage(currentPage + 1); });
+
+      document.getElementById('zoom-in-btn').addEventListener('click', function () {
+        zoom = Math.min(125, zoom + 10);
+        document.getElementById('zoom-label').textContent = zoom + '%';
+        document.getElementById('pdf-page-sheet').style.transform = 'scale(' + (zoom / 100) + ')';
+      });
+      document.getElementById('zoom-out-btn').addEventListener('click', function () {
+        zoom = Math.max(80, zoom - 10);
+        document.getElementById('zoom-label').textContent = zoom + '%';
+        document.getElementById('pdf-page-sheet').style.transform = 'scale(' + (zoom / 100) + ')';
+      });
+
+      document.querySelectorAll('.evidence-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          var page = parseInt(card.getAttribute('data-page'), 10);
+          if (page) setPage(page);
+        });
+      });
+
+      document.querySelectorAll('.ev-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-filter');
+          document.querySelectorAll('.ev-tab').forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.className = 'ev-tab pb-2.5 border-b-2 border-transparent text-on-surface-variant hover:text-on-surface font-label text-label-md cursor-pointer';
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'ev-tab pb-2.5 border-b-2 border-primary text-primary font-label text-label-md cursor-pointer';
+          document.querySelectorAll('.evidence-card').forEach(function (card) {
+            var pol = card.getAttribute('data-polarity');
+            card.hidden = (filter !== 'all' && pol !== filter);
+          });
+        });
+      });
+
+      document.getElementById('toggle-threshold-btn').addEventListener('click', function () {
+        document.getElementById('low-confidence-banner').hidden = false;
+        document.getElementById('evidence-panel').hidden = true;
+      });
+      document.getElementById('restore-evidence-btn').addEventListener('click', function () {
+        document.getElementById('low-confidence-banner').hidden = true;
+        document.getElementById('evidence-panel').hidden = false;
+      });
+
+      var sidebar = document.getElementById('app-sidebar');
+      var collapseBtn = document.getElementById('sidebar-collapse-btn');
+      if (collapseBtn && sidebar) {
+        collapseBtn.addEventListener('click', function () {
+          var collapsed = sidebar.classList.toggle('w-20');
+          sidebar.classList.toggle('w-64', !collapsed);
+          sidebar.querySelectorAll('.sidebar-label').forEach(function (el) { el.classList.toggle('hidden', collapsed); });
+        });
+      }
+      var drawer = document.getElementById('mobile-nav-drawer');
+      document.getElementById('mobile-menu-btn').addEventListener('click', function () { drawer.showModal(); });
+      document.getElementById('close-drawer-btn').addEventListener('click', function () { drawer.close(); });
+      var helpModal = document.getElementById('help-modal');
+      document.getElementById('help-modal-btn').addEventListener('click', function () { helpModal.showModal(); });
+      document.getElementById('close-help-btn').addEventListener('click', function () { helpModal.close(); });
+      document.getElementById('confirm-help-btn').addEventListener('click', function () { helpModal.close(); });
+    })();
+  </script>
+
+
+</body></html>
